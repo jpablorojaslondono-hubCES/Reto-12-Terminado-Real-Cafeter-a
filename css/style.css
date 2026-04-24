@@ -1,0 +1,166 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+.flex-section {
+    display: flex;                
+    justify-content: center;      
+    align-items: center;         
+    gap: 20px;                    
+    padding: 60px 20px;
+    flex-wrap: wrap;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right, #3e2723, #6d4c41);
+}
+
+.header img{
+
+text-align: center;
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 40px;
+}
+
+.logo img{
+
+width: 100px;
+border-radius: 50%;
+
+}
+
+
+
+.nav{
+
+font-family: Arial, Helvetica, sans-serif;
+font-size: 30px;
+
+}
+
+.nav a {
+    margin-right: 50px;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    font-size: 50px;
+    background-color: #1b1b1b;
+    border-radius: 8px;
+}
+
+.nav a:hover{
+    box-shadow: 5px 5px 10px black;
+ 
+ padding: 15px;
+    border-radius: 8px;
+    transition: 0.4s ease;
+
+}
+
+
+
+.hero {
+    height: 1200px;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://cdn.pixabay.com/photo/2017/04/16/18/01/coffee-2235370_1280.jpg') center/cover;
+}
+
+.hero-content button{
+
+margin-top: 45px;
+
+}
+
+.hero-content h1{
+
+    padding: 20px;
+
+}
+
+
+
+
+.beneficios {
+    background: linear-gradient(to right, #4e342e, #8d6e63);
+    font-size: 30px;
+}
+
+
+
+
+.productos {
+    background: linear-gradient(to right, #3e2723, #5d4037);
+}
+
+
+.cta {
+    flex-direction: column;
+    background: linear-gradient(to right, #6d4c41, #a1887f);
+    font-size: 35px;
+}
+
+
+.footer {
+    background: linear-gradient(to right, #1b1b1b, #3e2723);
+    
+}
+
+.footer img{
+
+    border-radius: 15px;
+width: 100px
+
+
+}
+
+
+.card {
+    background: #222;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    width: 550px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.btn {
+    padding: 15px 30px;
+    border: none;
+    background: #c67c4e;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 350px;
+    font-size: 45px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .flex-section {
+        flex-direction: column;
+    }
+}
